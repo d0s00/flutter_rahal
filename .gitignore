@@ -1,0 +1,60 @@
+# Flutter Build & Tooling Cache
+flutter_rahal/rahal/build/
+flutter_rahal/rahal/.dart_tool/
+flutter_rahal/rahal/android/.gradle/
+flutter_rahal/rahal/android/.kotlin/
+**/build/
+**/.dart_tool/
+
+# Environment & Secrets (NEVER COMMIT)
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+**/key.properties
+**/local.properties
+**/google-services.json
+**/GoogleService-Info.plist
+flutter_rahal/rahal/firebase.json
+**/*.local.dart
+.firebaserc
+firebase-debug.log*
+*.bak
+
+# Compiled Binaries & Archives
+*.apk
+*.aab
+*.ipa
+*.exe
+*.msi
+*.zip
+*.rar
+*.7z
+
+# Logs
+logs/
+*.log
+
+# OS & IDE Config
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+**/.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+*.swp
+*.swo
+*.tmp
+*.temp
+.~lock.*
+~$*
